@@ -18,10 +18,6 @@ Categories: ["Software Engineering", "Artificial Intelligence", "Education"]
 DisableComments: false
 ---
 
-# Les problèmes d’hier sont aussi ceux d’aujourd’hui : enseigner la programmation à l’ère de l’intelligence artificielle
-
-_De la pensée algorithmique à la qualité logicielle et à l’économie des tokens._
-
 À la suite de la journée de la [Société informatique de France (SIF)](https://www.societe-informatique-de-france.fr/) consacrée à l’enseignement, il me semble pertinent de prolonger la réflexion sur la place de la programmation et du génie logiciel dans nos formations à l’heure de l’intelligence artificielle générative.
 
 L’émergence des outils capables de générer, de corriger et de modifier du code pourrait laisser penser que certaines compétences traditionnellement enseignées en informatique perdent progressivement de leur importance.

@@ -18,7 +18,11 @@ Categories: ["Software Engineering", "Artificial Intelligence", "Education"]
 DisableComments: false
 ---
 
-À la suite de la journée de la [Société informatique de France (SIF)](https://www.societe-informatique-de-france.fr/) consacrée à l’enseignement, il me semble pertinent de prolonger la réflexion sur la place de la programmation et du génie logiciel dans nos formations à l’heure de l’intelligence artificielle générative.
+_De la pensée algorithmique à la qualité logicielle et à l’économie des tokens._
+
+À la suite de la journée thématique de la Société informatique de France (SIF), organisée le 2 décembre 2026 et intitulée [« Enseigner la programmation à l’ère de l’IA : quels apprentissages, quelles pratiques ? »](https://www.socinfo.fr/?agenda=journee-enseignement-2026), il me semble pertinent de prolonger la réflexion sur la place de la programmation et du génie logiciel dans nos formations à l’heure de l’intelligence artificielle générative.
+
+Je souhaite aborder cette question sous un angle complémentaire : celui de la persistance des problèmes historiques de l’informatique et de l’émergence de nouvelles contraintes économiques liées à l’utilisation des grands modèles de langage, notamment l’économie des tokens.
 
 L’émergence des outils capables de générer, de corriger et de modifier du code pourrait laisser penser que certaines compétences traditionnellement enseignées en informatique perdent progressivement de leur importance.
 
@@ -127,7 +131,7 @@ Dès lors, si une intelligence artificielle peut produire une solution et qu’u
 
 L’utilisation d’un LLM comme évaluateur ne constitue pas une garantie de correction. Un modèle chargé d’évaluer une solution peut lui-même commettre des erreurs, présenter des biais ou partager certaines limitations avec le modèle ayant produit cette solution.
 
-Les travaux de [Zheng et al. (2023), publiés à NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html), montrent que les LLM peuvent constituer des évaluateurs pertinents pour certaines tâches. Ils mettent néanmoins en évidence plusieurs limites, notamment des biais de position, de verbosité, de préférence pour certaines productions et des capacités de raisonnement limitées.
+Les travaux de [Zheng et al. (2023), publiés à NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html), montrent que les LLM peuvent constituer des évaluateurs pertinents pour certaines tâches. Ils mettent néanmoins en évidence plusieurs limites, notamment des biais de position, de verbosité, d’auto-préférence et des capacités de raisonnement limitées.
 
 Dans le cas de notre application de gestion de stock, un premier modèle pourrait générer un algorithme de valorisation des stocks et un second considérer cet algorithme comme correct, sans que la méthode retenue corresponde effectivement aux exigences métier de l’entreprise.
 
@@ -151,7 +155,9 @@ Lorsque des problèmes utilisés pour évaluer un modèle figurent également da
 
 Un modèle capable de résoudre un exercice classique d’algorithmique est-il nécessairement capable de résoudre une variante inédite de ce même problème ?
 
-Les travaux de [Zheng et al. (2025), publiés à NeurIPS, sur LiveCodeBench Pro](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9712b78386cebdc3db7f1a48c2d20edb-Abstract-Datasets_and_Benchmarks_Track.html), proposent un benchmark fondé sur de nouveaux problèmes de programmation compétitive afin de limiter les risques de contamination. Ils mettent également en évidence des difficultés persistantes dans certaines tâches nécessitant un raisonnement algorithmique complexe.
+Les travaux de [Jain et al. (2025), publiés à ICLR, sur LiveCodeBench](https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html), proposent un dispositif d’évaluation régulièrement alimenté par de nouveaux problèmes de programmation afin de limiter les risques de contamination des données.
+
+Plus récemment, les travaux de [Zheng et al. (2025), publiés à NeurIPS, sur LiveCodeBench Pro](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9712b78386cebdc3db7f1a48c2d20edb-Abstract-Datasets_and_Benchmarks_Track.html), mettent en évidence des difficultés persistantes dans certaines tâches de programmation compétitive nécessitant un raisonnement algorithmique complexe.
 
 Ce problème n’est pas entièrement nouveau. La séparation entre les données d’apprentissage et les données de test constitue depuis longtemps un principe fondamental de l’apprentissage automatique.
 
@@ -303,7 +309,7 @@ On pourrait, par exemple, demander aux étudiants de développer deux versions f
 
 Les étudiants seraient ensuite invités à soumettre les mêmes demandes d’évolution à un agent IA, dans des conditions expérimentales comparables, et à mesurer :
 
-- La consommation de tokens.
+- La consommation totale de tokens en entrée et en sortie.
 - Le coût des interactions.
 - Le nombre d’itérations nécessaires.
 - Le temps de réalisation.
@@ -313,6 +319,8 @@ Les étudiants seraient ensuite invités à soumettre les mêmes demandes d’é
 Pour rendre cette expérimentation pertinente, il serait nécessaire de contrôler les modèles utilisés, les instructions fournies, les mécanismes de sélection du contexte et les critères de validation.
 
 Il serait également intéressant de proposer des tâches inédites afin de limiter les risques de contamination des données et de ne pas faire reposer l’évaluation exclusivement sur un LLM-as-a-Judge.
+
+Les résultats pourraient ensuite être mis en relation avec différentes métriques classiques du génie logiciel, telles que la complexité cyclomatique, le couplage, la cohésion ou le taux de duplication du code.
 
 Une telle activité permettrait de relier l’apprentissage de la programmation, les principes du génie logiciel, l’expérimentation scientifique et l’utilisation raisonnée de l’intelligence artificielle.
 
@@ -362,14 +370,16 @@ Il ne s’agit donc pas de continuer à enseigner la programmation exactement co
 
 ## Références bibliographiques
 
-- Kang, D., Seo, K., & Kim, T. (2024). Revisiting the Impact of Pursuing Modularity for Code Generation. _Findings of the Association for Computational Linguistics: EMNLP 2024_, pp. 11561–11571. Association for Computational Linguistics. [https://doi.org/10.18653/v1/2024.findings-emnlp.676](https://doi.org/10.18653/v1/2024.findings-emnlp.676)
+- Jain, N., Han, K., Gu, A., Li, W.-D., Yan, F., Zhang, T., Wang, S. I., Solar-Lezama, A., Sen, K., & Stoica, I. (2025). LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code. _International Conference on Learning Representations (ICLR 2025)_. [Article](https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html).
 
-- Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D., & Grossman, T. (2023). Studying the Effect of AI Code Generators on Supporting Novice Learners in Introductory Programming. _Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI 2023)_. Association for Computing Machinery. [https://doi.org/10.1145/3544548.3580919](https://doi.org/10.1145/3544548.3580919)
+- Kang, D., Seo, K., & Kim, T. (2024). Revisiting the Impact of Pursuing Modularity for Code Generation. _Findings of the Association for Computational Linguistics: EMNLP 2024_, pp. 11561–11571. [https://doi.org/10.18653/v1/2024.findings-emnlp.676](https://doi.org/10.18653/v1/2024.findings-emnlp.676).
 
-- Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do Users Write More Insecure Code with AI Assistants? _Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS 2023)_. Association for Computing Machinery. [https://doi.org/10.1145/3576915.3623157](https://doi.org/10.1145/3576915.3623157)
+- Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D., & Grossman, T. (2023). Studying the Effect of AI Code Generators on Supporting Novice Learners in Introductory Programming. _Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI 2023)_. [https://doi.org/10.1145/3544548.3580919](https://doi.org/10.1145/3544548.3580919).
 
-- Zhang, F., Chen, B., Zhang, Y., Keung, J., Liu, J., Zan, D., Mao, Y., Lou, J.-G., & Chen, W. (2023). RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation. _Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023)_, pp. 2471–2484. Association for Computational Linguistics. [https://doi.org/10.18653/v1/2023.emnlp-main.151](https://doi.org/10.18653/v1/2023.emnlp-main.151)
+- Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do Users Write More Insecure Code with AI Assistants? _Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS 2023)_. [https://doi.org/10.1145/3576915.3623157](https://doi.org/10.1145/3576915.3623157).
 
-- Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z., Li, Z., Li, D., Xing, E. P., Zhang, H., Gonzalez, J. E., & Stoica, I. (2023). Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. _Advances in Neural Information Processing Systems_, vol. 36 (NeurIPS 2023), Datasets and Benchmarks Track. [Article](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html)
+- Zhang, F., Chen, B., Zhang, Y., Keung, J., Liu, J., Zan, D., Mao, Y., Lou, J.-G., & Chen, W. (2023). RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation. _Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023)_. [https://doi.org/10.18653/v1/2023.emnlp-main.151](https://doi.org/10.18653/v1/2023.emnlp-main.151).
 
-- Zheng, Z., Cheng, Z., Shen, Z., Zhou, S., Liu, K., He, H., Li, D., Wei, S., Hao, H., Yao, J., Sheng, P., Wang, Z., Chai, W., Korolova, A., Henderson, P., Arora, S., Viswanath, P., Shang, J., & Xie, S. (2025). LiveCodeBench Pro: How Do Olympiad Medalists Judge LLMs in Competitive Programming? _Advances in Neural Information Processing Systems_, vol. 38 (NeurIPS 2025), Datasets and Benchmarks Track. [Article](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9712b78386cebdc3db7f1a48c2d20edb-Abstract-Datasets_and_Benchmarks_Track.html)
+- Zheng, L., et al. (2023). Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. _Advances in Neural Information Processing Systems_, vol. 36 (NeurIPS 2023), Datasets and Benchmarks Track. [Article](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html).
+
+- Zheng, Z., Cheng, Z., Shen, Z., Zhou, S., Liu, K., He, H., Li, D., Wei, S., Hao, H., Yao, J., Sheng, P., Wang, Z., Chai, W., Korolova, A., Henderson, P., Arora, S., Viswanath, P., Shang, J., & Xie, S. (2025). LiveCodeBench Pro: How Do Olympiad Medalists Judge LLMs in Competitive Programming? _Advances in Neural Information Processing Systems_, vol. 38 (NeurIPS 2025), Datasets and Benchmarks Track. [Article](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9712b78386cebdc3db7f1a48c2d20edb-Abstract-Datasets_and_Benchmarks_Track.html).

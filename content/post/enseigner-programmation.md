@@ -70,7 +70,7 @@ Nous n’enseignons pas les mathématiques pour concurrencer les calculatrices. 
 
 ## 2. Les problèmes de correction algorithmique n’ont pas disparu
 
-Cette réflexion me rappelle une discussion avec un ami qui avait créé une application de gestion de stock. Je lui ai posé une question relativement simple :
+Cette réflexion me rappelle une discussion avec un ami qui avait créé une application de gestion de stock par des agents IA. Je lui ai posé une question relativement simple :
 
 > Quelle méthode as-tu utilisée pour garantir l’exactitude des calculs lorsque les approvisionnements successifs d’un même produit sont effectués à des prix différents ?
 

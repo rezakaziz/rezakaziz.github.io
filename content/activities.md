@@ -5,7 +5,7 @@ title = 'Activities '
 description = ''
 +++
 
-I am an Associate Professor at Cnam Bretagne, where I carry out teaching, research, and engineering activities in cybersecurity.
+I am an Assistant Professor at Cnam Bretagne, where I carry out teaching, research, and engineering activities in cybersecurity.
 
 My work lies at the intersection of cybersecurity, artificial intelligence, privacy, and distributed systems, combining academic research with practical engineering to develop secure, trustworthy, and resilient digital technologies.
 
@@ -13,19 +13,19 @@ My activities focus on three complementary areas:
 
 - **AI Security & Privacy**
 
-  > I investigate the security and privacy challenges of artificial intelligence, focusing on protecting AI systems 
-  > against adversarial threats, preserving sensitive information, and developing trustworthy and privacy-preserving 
+  > I investigate the security and privacy challenges of artificial intelligence, focusing on protecting AI systems
+  > against adversarial threats, preserving sensitive information, and developing trustworthy and privacy-preserving
   > AI approaches.
 
 - **Cybersecurity & Threat Detection**
 
-  > I research and develop mechanisms for securing networks, systems, and applications, with a 
-  > particular focus on threat detection, security monitoring, trust modeling, and the application of 
+  > I research and develop mechanisms for securing networks, systems, and applications, with a
+  > particular focus on threat detection, security monitoring, trust modeling, and the application of
   > AI to cybersecurity.
 
 - **Secure & Reliable Systems Engineering**
-  > I design and evaluate secure and reliable distributed systems, integrating observability, 
-  > automation, privacy-enhancing technologies, and cryptographic mechanisms while considering 
+  > I design and evaluate secure and reliable distributed systems, integrating observability,
+  > automation, privacy-enhancing technologies, and cryptographic mechanisms while considering
   > real-world operational constraints.
 
 ---
@@ -64,28 +64,26 @@ Together, these research directions address three complementary challenges: **ve
 
 📚 See my full list of publications on **[Google Scholar](https://scholar.google.fr/citations?user=sfVG05sAAAAJ)**.
 
-
 ---
 
 ## Supervision Activities
 
-* **2025–Present – Thomas Spessot** – Engineering Student – **IRSM** *(Ongoing)*
+- **2025–Present – Thomas Spessot** – Engineering Student – **IRSM** _(Ongoing)_
 
-    Topic: *Microsoft Intune Strategies within Pay.UK*.
+  Topic: _Microsoft Intune Strategies within Pay.UK_.
 
-* **2025–2026 – Alternative Project Supervision** – **CNAM Paris**
+- **2025–2026 – Alternative Project Supervision** – **CNAM Paris**
+  - **Group 1 (DSP08):** Pierre Herzog, Mathis Masset, and Lucila Vanhalle.
 
-  * **Group 1 (DSP08):** Pierre Herzog, Mathis Masset, and Lucila Vanhalle.
+    Topic: _Design and Development of a Web Application for Dynamic Data Management in Role-Playing Games_.
 
-      Topic: *Design and Development of a Web Application for Dynamic Data Management in Role-Playing Games*.
-  * **Group 2 (DSP09):** Christian Jin, Jacques Lin, and Jordan Moysan.
+  - **Group 2 (DSP09):** Christian Jin, Jacques Lin, and Jordan Moysan.
 
-      Topic: *Design and Development of a Video Game E-Commerce Platform*.
+    Topic: _Design and Development of a Video Game E-Commerce Platform_.
 
-* **2023–2024 – Maya Benabdellatif** – Master's Student
+- **2023–2024 – Maya Benabdellatif** – Master's Student
 
-    Topic: *Differentially Private Meta-Learning*.
-
+  Topic: _Differentially Private Meta-Learning_.
 
 ---
 
